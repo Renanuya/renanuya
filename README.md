@@ -5,7 +5,7 @@ Hi, I'm Ali Renan Uyanık. I'm a university student with a keen interest in stay
 I use GitHub mostly to store and synchronize my work.<br>
 But I have a few open source projects: \
 
-- [Buy Me a Tokens](https://github.com/Renanuya/buymeatokens-oss).\
+- [Buy Me a Tokens](https://github.com/Renanuya/buymeatokens-oss).
 - [Buy Me a Tokens Discord Bot](https://github.com/Renanuya/buymeatokens-discord-bot).
 
 ### .text
